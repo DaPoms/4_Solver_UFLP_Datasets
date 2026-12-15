@@ -1,0 +1,19 @@
+This package contains k-median-type problems for uncapacitated facility 
+location. The files in the package are as follows:
+
+*-10		Problems for facility location, 
+		for * = 500, 1000, 1500, 2000, 2500, 3000
+
+README	   	This file
+
+The problem file structure is as follows:
+On the first line there is the number of 
+facilities, customers and a, which is always 0. Then on each line there is the data for one 
+of the facilities:
+[number] [opening cost] [cost of connect. customer 1] ... [cost of connect. customer m]
+
+The solution files consist of one line. The ith number is the facility, 
+to which customer i is connected. Facility numbering starts with 0. The 
+final number in the file is the cost of the solution.
+
+Martin Hoefer, 2005
