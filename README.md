@@ -12,7 +12,7 @@ Beasley, J E. “OR-Library.” Uncapacitated Location,
 [people.brunel.ac.uk/~mastjjb/jeb/orlib/uncapinfo.html](https://people.brunel.ac.uk/~mastjjb/jeb/orlib/uncapinfo.html). 
 
 ## Warm starts:
-- Elements contained within the square brackets designate each customer’s assigned facility.
+- Elements contained within the square brackets designate each customer’s assigned facility. The facilities are referenced based on 0 indexing (the 1st facility is number 0).
     - Ex: The 1st number is for the 1st customer’s assigned facility, 2nd for 2nd, and so on.
 - Only covers MED and Ghosh symmetric/asymmetric warm starts as these are the only Glover multi-wave algorithm warm starts we had access to.
 
