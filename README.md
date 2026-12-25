@@ -18,7 +18,3 @@ Beasley, J E. “OR-Library.” Uncapacitated Location,
 
 ## Notes
 - MED problems are generated using the K-median instance generator in the UflLib, in which I just took each base problem (designated as #-10) and divided the fixed facility costs by a factor of 10 and 100 for each.
-- I made minor changes from UflLib in each dataset.
-    - Flattening problems into the same folder.
-    - Removing filenames from the start of each test file.
-    - Removed optimality files (can be found from my citations if desired).
